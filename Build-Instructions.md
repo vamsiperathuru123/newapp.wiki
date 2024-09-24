@@ -1,7 +1,7 @@
-## Make sure Flutter is installed and correctly set up. To verify, run:
+### Make sure Flutter is installed and correctly set up. To verify, run:
 flutter doctor
 
-## To build the app for a specific platform, run the following commands:
+### To build the app for a specific platform, run the following commands:
 
 ### For Android:
 flutter build apk
