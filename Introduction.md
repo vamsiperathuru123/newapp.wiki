@@ -1,0 +1,1 @@
+This Flutter application fetches data from the JSON Placeholder API, displaying posts and user information. The app features a search functionality for users, navigation through different pages, and a user profile page showcasing posts by the user.
