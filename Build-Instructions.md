@@ -1,12 +1,12 @@
 ## Make sure Flutter is installed and correctly set up. To verify, run:
 flutter doctor
 
-This will generate an APK in the build/app/outputs/flutter-apk/ directory.
-
 ## To build the app for a specific platform, run the following commands:
 
 ### For Android:
 flutter build apk
+
+This will generate an APK in the build/app/outputs/flutter-apk/ directory.
 
 ### For iOS: (Make sure you are on a macOS system with Xcode installed.)
 flutter build ios
